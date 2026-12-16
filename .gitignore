@@ -78,3 +78,9 @@ node_modules/
 outputs/server.db
 !.env.example
 *.tsbuildinfo
+
+# Local-only large/runtime artifacts
+Model/base/
+normalization/logs/
+outputs/nop_bai_KLTN_*/
+re_v3/data/synthetic/llm_cache.jsonl

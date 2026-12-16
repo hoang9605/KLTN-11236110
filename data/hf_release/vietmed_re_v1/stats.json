@@ -1,0 +1,49 @@
+{
+  "train": {
+    "sentences": 717,
+    "pairs": 1632,
+    "positive": 866,
+    "by_label": {
+      "NO_RELATION": 766,
+      "located_at": 714,
+      "treated_by_procedure": 69,
+      "treated_by": 44,
+      "diagnosed_by": 26,
+      "has_dosage": 13
+    },
+    "by_origin": {
+      "expert": 1529,
+      "llm": 103
+    }
+  },
+  "validation": {
+    "sentences": 76,
+    "pairs": 143,
+    "positive": 96,
+    "by_label": {
+      "located_at": 83,
+      "NO_RELATION": 47,
+      "treated_by_procedure": 11,
+      "treated_by": 2
+    },
+    "by_origin": {
+      "expert": 143
+    }
+  },
+  "test": {
+    "sentences": 95,
+    "pairs": 212,
+    "positive": 136,
+    "by_label": {
+      "located_at": 115,
+      "NO_RELATION": 76,
+      "treated_by_procedure": 9,
+      "treated_by": 6,
+      "has_dosage": 3,
+      "diagnosed_by": 3
+    },
+    "by_origin": {
+      "expert": 212
+    }
+  }
+}
